@@ -24,11 +24,11 @@ public class Application {
         Evento manifestazione = new Evento("manifestazione", "festa a sorpresa", TipoEvento.PUBBLICO, 1000);
         Evento assemblea = new Evento("assemblea", "assemblea d'istituto scolastico", TipoEvento.PRIVATO, 200);
 
-//        eventDao.save(festa);
-//        eventDao.save(meeting);
-//        eventDao.save(patrono);
-//        eventDao.save(manifestazione);
-//        eventDao.save(assemblea);
+        eventDao.save(festa);
+        eventDao.save(meeting);
+        eventDao.save(patrono);
+        eventDao.save(manifestazione);
+        eventDao.save(assemblea);
 
 //        eventDao.deleteFromId(3);
 

@@ -24,6 +24,7 @@ public class Evento {
     private String descrizione;
 
     @Column(name = "tipo_evento")
+    @Enumerated(EnumType.STRING)
     private TipoEvento tipoEvento;
 
     @Column(name = "partecipanti")
